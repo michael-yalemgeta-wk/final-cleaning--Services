@@ -91,4 +91,4 @@ A cutting-edge, full-stack management system designed for cleaning service provi
 Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
-*Built with ❤️ by the Pristine Clean Team.*
+*Built by Mickey.*
